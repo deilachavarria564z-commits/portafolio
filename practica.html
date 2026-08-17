@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Primera Página</title>
+    <style>
+        body {
+            background-color: #02060038;
+            padding: 1dvh;
+        }
+
+        /* Esto es porque es una Clase */
+        .text-bold {
+            font-weight: bold;
+            font-size: xx-large;
+            color: #203;
+            text-transform: uppercase;
+            font-family: cursive;
+        }
+
+        /* Esto es porque es un ID */
+        #second_text {
+            text-transform: capitalize;
+            color: antiquewhite;
+            background-color: blue;
+        }
+
+        .shopping-badge {
+            background-color: green;
+            border-radius: 100%;
+            padding: 2px 6px;
+            font-size: 10px;
+        }
+
+        .shopping-box {
+            background-color: yellow;
+            width: fit-content;
+            padding: 30px 50px 50px 10px;
+            border: 1px red dotted;
+            border-radius: 4px;
+        }
+        #pizza_h2{
+            text-align: center;
+        }
+    </style>
+</head>
+
+<body>
+    <div>
+        <h2 id="pizza_h2">Pizzaaa</h2>
+        
+        <button type="button">Solicitar Pizza</button>
+        <br>
+        <input type="color" value="#02060038">
+        <br>
+        <input type="email" value="" placeholder="Correo:">
+        <br>
+        <input type="number" value="" placeholder="Numero">
+     <br>
+        <input type="radio" name="gender" value="f" placeholder="Numero">
+        <input type="radio" name="gender" value="m" placeholder="Numero">
+     <br>
+        <input type="range" value="20" min="10" max="100" placeholder="Numero">
+
+        <a target="_blank" href="https://www.google.com/search?q=Adan">Adan</a>
+
+        <form action="https://www.google.com/search">
+            <input type="text" name="q" placeholder="Ingrese lo que sea">
+            <input type="submit" value="Buscar en google">
+        </form>
+
+
+        <p class="text-bold">Bienvenidos a mi primer <label style="color: red;">
+                p&aacute;gina</label>
+        </p>
+        <p id="second_text">estamos en el a&ntilde;o 2026</p>
+
+        <span class="text-bold">Paguen a tony</span>
+
+        <div class="shopping-box">Carrito <span class="shopping-badge">1</span>
+        </div>
+    </div>
+</body>
+
+</html>
